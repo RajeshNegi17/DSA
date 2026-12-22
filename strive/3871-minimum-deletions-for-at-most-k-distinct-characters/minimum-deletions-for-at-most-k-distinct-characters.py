@@ -5,15 +5,13 @@ class Solution:
         for char in s:
             freq[char] = freq.get(char,0) + 1
 
-        for i in freq:
-            count += 1
-            
+        count = len(freq)
+
         if count <= k:
             return 0
         else:
             d = count - k
         
         freq = sorted(freq.values())
-        for i in range(d):
-            result += freq[i]
+        result = sum(freq[:d])
         return result
