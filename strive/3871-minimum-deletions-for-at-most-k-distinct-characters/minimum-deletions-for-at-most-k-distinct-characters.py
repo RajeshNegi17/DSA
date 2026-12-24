@@ -9,6 +9,7 @@ class Solution:
 
         if count <= k:
             return 0
+            
         else:
             d = count - k
         
