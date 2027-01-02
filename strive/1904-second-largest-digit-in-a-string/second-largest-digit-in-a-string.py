@@ -3,7 +3,7 @@ class Solution:
         first = second = -1
         for char in s:
             if char.isdigit():
-                digit = ord(char) - ord('0')
+                digit = int(char)
                 if digit > first:
                     second = first
                     first = digit
